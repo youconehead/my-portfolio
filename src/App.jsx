@@ -1,37 +1,21 @@
 import './App.css';
-import noob from "./assets/noob.jpg";
+import Food from "./components/Food";
+import Footer from "./components/Footer";
+import Header from "./components/Header";
+import InterestCard from "./components/InterestCard";
+import AboutMeCard from "./components/AboutMeCard";
 function App() {
-
-  const yourName = "Artin";
-
-  const currentYear = 2026;
-
-  const color = "orange";
-
-  return (
-
+  return(
     <div>
-
-      <h1>Hello, React!</h1>
-
-      <h2>My name is {yourName}</h2>
-
-      <p>Three things im excited for:</p>
-      <ul>
-        <li>Figuring out the structure</li>
-        <li>Learning how to use React in websites</li>
-        <li>Getting it working for real websites</li>
-      </ul>
-
-      <p>I’m learning React in {currentYear}.</p>
-      <p style={{ color: color }}>This is my favorite color</p>
-      <p>This is my first React component!</p>
-    <img src={noob} alt="Noob" />
+      <Header />
+      <main>
+        <h2>Welcome to my website!</h2>
+        <Food />
+      </main>
+      <Footer />
+      <InterestCard />
+      <AboutMeCard />
     </div>
-
   );
-
 }
-
-
 export default App;
