@@ -4,6 +4,7 @@ import Footer from "./components/Footer";
 import Header from "./components/Header";
 import InterestCard from "./components/InterestCard";
 import AboutMeCard from "./components/AboutMeCard";
+import About from "./pages/About";
 function App() {
   return(
     <div>
@@ -15,6 +16,7 @@ function App() {
       <Footer />
       <InterestCard />
       <AboutMeCard />
+      <About />
     </div>
   );
 }
